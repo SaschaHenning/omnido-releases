@@ -3,7 +3,8 @@
 Public distribution channel for **Omnido**, a macOS menu-bar app that captures a
 task from any window together with its source and jumps back to that source
 later. The application source lives in a separate, private repository; this repo
-holds only the built releases and their notes.
+holds only the built releases and their notes. Features, pricing and FAQ:
+[saschahenning.de/en/apps/omnido](https://www.saschahenning.de/en/apps/omnido/).
 
 ## Download
 
